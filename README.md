@@ -24,7 +24,7 @@ This GitHub showcases my applied projects in **governed enterprise AI, multi-age
 
 *Rules you can trust. Reasoning that scales. People in control.*
 
-https://github.com/user-attachments/assets/87328fd4-e6fe-455c-9dd8-aa49d803641f
+https://github.com/user-attachments/assets/a140f91c-9cdb-44c2-b4e8-799a4d4d4796
 
 Growth OS coordinates deterministic rules, AI reasoning, orchestration and people across **Marketing, Sales, Commerce and Service**. Four domain agents assess every customer signal together, rules decide what is allowed, durable workflows carry out the action, and people approve what matters.
 
